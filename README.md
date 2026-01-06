@@ -67,18 +67,6 @@ clang++ -g -Wpedantic -std=c++20 main.cpp -o main.exe
 
 ---
 
-## Completed Features
-
-All features were implemented in the solution:
-
-- File input
-- Drawing events from the arrival queue and putting them through the appropriate stations
-- Combining events into complete orders that get placed in the serve queue
-- Order expiry
-- An extra variable: beverage service
-
----
-
 ## Experiment
 
 The experiment performed on the simulation involved varying the number of items per order (3 levels: 2, 4, 6) and the
@@ -110,7 +98,6 @@ For example, the file `events-B3.txt` corresponds the third trial for 4 items/or
 ## Author
 
 Michel Préjet \
-prejetm@myumanitoba.ca \
 Last updated December 2nd, 2025
 
 ---
