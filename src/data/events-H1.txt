@@ -1,0 +1,16 @@
+1,80,mcmuffin
+1,80,latte
+1,80,big-mac
+1,80,fries
+10,89,double-big-mac
+10,89,quarter-pounder
+10,89,cheeseburger
+10,89,root-beer
+19,98,root-beer
+19,98,coffee
+19,98,sausage-mcgriddles
+19,98,big-mac
+28,107,cappuccino
+28,107,coca-cola
+28,107,junior-chicken
+28,107,muffin

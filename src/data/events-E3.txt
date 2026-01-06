@@ -1,0 +1,16 @@
+1,80,latte
+1,80,fries
+1,80,poutine
+1,80,hot-chocolate
+6,85,muffin
+6,85,double-big-mac
+6,85,big-mac
+6,85,latte
+11,90,coffee
+11,90,big-mac
+11,90,coffee
+11,90,chicken-nuggets
+16,95,hot-chocolate
+16,95,double-big-mac
+16,95,breakfast-wrap
+16,95,coca-cola

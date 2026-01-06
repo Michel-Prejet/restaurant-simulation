@@ -1,0 +1,8 @@
+1,80,chicken-nuggets
+1,80,bagel
+6,85,chicken-nuggets
+6,85,mcmuffin
+11,90,bagel
+11,90,hot-chocolate
+16,95,cheeseburger
+16,95,cappuccino

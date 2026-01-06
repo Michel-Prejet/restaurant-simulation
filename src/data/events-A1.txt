@@ -1,0 +1,8 @@
+1,85,muffin
+1,85,bagel
+2,81,cappuccino
+2,81,poutine
+3,83,coffee
+3,83,junior-chicken
+4,84,quarter-pounder
+4,84,mccrispy

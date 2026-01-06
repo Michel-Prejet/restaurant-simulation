@@ -1,0 +1,16 @@
+1,80,mccrispy
+1,80,burrito
+1,80,fries
+1,80,cheeseburger
+10,89,mccrispy
+10,89,poutine
+10,89,double-big-mac
+10,89,fries
+19,98,big-mac
+19,98,espresso
+19,98,coca-cola
+19,98,junior-chicken
+28,107,iced-tea
+28,107,breakfast-wrap
+28,107,muffin
+28,107,iced-tea

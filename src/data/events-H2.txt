@@ -1,0 +1,16 @@
+1,80,coca-cola
+1,80,mccrispy
+1,80,hamburger
+1,80,hamburger
+10,89,junior-chicken
+10,89,burrito
+10,89,cheeseburger
+10,89,big-mac
+19,98,coffee
+19,98,poutine
+19,98,root-beer
+19,98,chicken-nuggets
+28,107,espresso
+28,107,hot-chocolate
+28,107,cappuccino
+28,107,fries

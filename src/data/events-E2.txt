@@ -1,0 +1,16 @@
+1,80,hot-chocolate
+1,80,sausage-mcgriddles
+1,80,breakfast-wrap
+1,80,coffee
+6,85,hot-chocolate
+6,85,hamburger
+6,85,root-beer
+6,85,sausage-mcgriddles
+11,90,mcmuffin
+11,90,poutine
+11,90,sausage-mcgriddles
+11,90,iced-tea
+16,95,big-mac
+16,95,big-mac
+16,95,hot-chocolate
+16,95,iced-tea

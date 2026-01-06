@@ -1,0 +1,8 @@
+1,80,mccrispy
+1,80,double-big-mac
+10,89,mccrispy
+10,89,latte
+19,98,burrito
+19,98,cappuccino
+28,107,latte
+28,107,big-mac

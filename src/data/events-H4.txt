@@ -1,0 +1,16 @@
+1,80,burrito
+1,80,quarter-pounder
+1,80,muffin
+1,80,double-big-mac
+10,89,muffin
+10,89,cappuccino
+10,89,breakfast-wrap
+10,89,double-big-mac
+19,98,coca-cola
+19,98,latte
+19,98,double-big-mac
+19,98,coffee
+28,107,fries
+28,107,breakfast-wrap
+28,107,muffin
+28,107,junior-chicken

@@ -1,0 +1,8 @@
+1,80,coca-cola
+1,80,coffee
+2,81,hot-chocolate
+2,81,double-big-mac
+3,82,cappuccino
+3,82,bagel
+4,83,chicken-nuggets
+4,83,junior-chicken

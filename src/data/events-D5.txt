@@ -1,0 +1,8 @@
+1,80,junior-chicken
+1,80,cheeseburger
+6,85,double-big-mac
+6,85,cappuccino
+11,90,muffin
+11,90,mcmuffin
+16,95,quarter-pounder
+16,95,muffin

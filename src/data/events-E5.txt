@@ -1,0 +1,16 @@
+1,80,bagel
+1,80,muffin
+1,80,muffin
+1,80,cappuccino
+6,85,sausage-mcgriddles
+6,85,big-mac
+6,85,junior-chicken
+6,85,hot-chocolate
+11,90,breakfast-wrap
+11,90,fries
+11,90,iced-tea
+11,90,chicken-nuggets
+16,95,hot-chocolate
+16,95,big-mac
+16,95,hamburger
+16,95,quarter-pounder

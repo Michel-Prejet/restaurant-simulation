@@ -1,0 +1,16 @@
+1,80,burrito
+1,80,root-beer
+1,80,coca-cola
+1,80,bagel
+2,82,espresso
+2,82,hamburger
+2,82,muffin
+2,82,chicken-nuggets
+3,83,junior-chicken
+3,83,cheeseburger
+3,83,hot-chocolate
+3,83,quarter-pounder
+4,84,poutine
+4,84,breakfast-wrap
+4,84,sausage-mcgriddles
+4,84,mcmuffin

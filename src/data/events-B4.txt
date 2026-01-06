@@ -1,0 +1,16 @@
+1,80,quarter-pounder
+1,80,cappuccino
+1,80,breakfast-wrap
+1,80,sausage-mcgriddles
+2,81,quarter-pounder
+2,81,hamburger
+2,81,double-big-mac
+2,81,root-beer
+3,82,junior-chicken
+3,82,junior-chicken
+3,82,big-mac
+3,82,poutine
+4,83,cheeseburger
+4,83,muffin
+4,83,coffee
+4,83,hamburger

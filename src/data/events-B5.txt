@@ -1,0 +1,16 @@
+1,80,junior-chicken
+1,80,mcmuffin
+1,80,mccrispy
+1,80,espresso
+2,81,hot-chocolate
+2,81,sausage-mcgriddles
+2,81,root-beer
+2,81,poutine
+3,82,big-mac
+3,82,mccrispy
+3,82,coca-cola
+3,82,chicken-nuggets
+4,83,cheeseburger
+4,83,burrito
+4,83,mcmuffin
+4,83,burrito

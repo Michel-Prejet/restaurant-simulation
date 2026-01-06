@@ -1,0 +1,8 @@
+1,80,chicken-nuggets
+1,80,cappuccino
+10,89,espresso
+10,89,fries
+19,98,sausage-mcgriddles
+19,98,poutine
+28,107,mccrispy
+28,107,mccrispy

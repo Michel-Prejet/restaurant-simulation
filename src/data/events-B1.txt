@@ -1,0 +1,16 @@
+1,80,cappuccino
+1,80,double-big-mac
+1,80,poutine
+1,80,hot-chocolate
+2,82,latte
+2,82,burrito
+2,82,quarter-pounder
+2,82,double-big-mac
+3,83,iced-tea
+3,83,coca-cola
+3,83,root-beer
+3,83,mcmuffin
+4,84,sausage-mcgriddles
+4,84,chicken-nuggets
+4,84,bagel
+4,84,double-big-mac

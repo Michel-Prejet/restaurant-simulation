@@ -1,0 +1,8 @@
+1,80,espresso
+1,80,bagel
+6,85,double-big-mac
+6,85,coca-cola
+11,90,hot-chocolate
+11,90,sausage-mcgriddles
+16,95,coca-cola
+16,95,coca-cola

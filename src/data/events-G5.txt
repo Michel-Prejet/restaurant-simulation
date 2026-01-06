@@ -1,0 +1,8 @@
+1,80,cappuccino
+1,80,muffin
+10,89,fries
+10,89,root-beer
+19,98,espresso
+19,98,espresso
+28,107,cheeseburger
+28,107,bagel

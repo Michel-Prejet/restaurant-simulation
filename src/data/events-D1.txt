@@ -1,0 +1,8 @@
+1,80,quarter-pounder
+1,80,cappuccino
+6,85,sausage-mcgriddles
+6,85,hot-chocolate
+11,90,root-beer
+11,90,latte
+16,95,coca-cola
+16,95,bagel

@@ -1,0 +1,16 @@
+1,80,muffin
+1,80,quarter-pounder
+1,80,latte
+1,80,burrito
+6,85,coca-cola
+6,85,poutine
+6,85,mccrispy
+6,85,coca-cola
+11,90,poutine
+11,90,cheeseburger
+11,90,double-big-mac
+11,90,hamburger
+16,95,big-mac
+16,95,breakfast-wrap
+16,95,cappuccino
+16,95,sausage-mcgriddles

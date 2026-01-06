@@ -1,0 +1,8 @@
+1,80,quarter-pounder
+1,80,junior-chicken
+10,89,junior-chicken
+10,89,poutine
+19,98,big-mac
+19,98,burrito
+28,107,coca-cola
+28,107,sausage-mcgriddles

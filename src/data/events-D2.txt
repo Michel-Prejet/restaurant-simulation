@@ -1,0 +1,8 @@
+1,80,cappuccino
+1,80,fries
+6,85,mcmuffin
+6,85,cappuccino
+11,90,quarter-pounder
+11,90,coca-cola
+16,95,burrito
+16,95,coca-cola

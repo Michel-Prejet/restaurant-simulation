@@ -1,0 +1,16 @@
+1,80,mccrispy
+1,80,quarter-pounder
+1,80,big-mac
+1,80,chicken-nuggets
+2,82,muffin
+2,82,coca-cola
+2,82,hot-chocolate
+2,82,coffee
+3,83,hamburger
+3,83,breakfast-wrap
+3,83,poutine
+3,83,double-big-mac
+4,84,burrito
+4,84,fries
+4,84,junior-chicken
+4,84,iced-tea

@@ -1,0 +1,8 @@
+1,80,cheeseburger
+1,80,sausage-mcgriddles
+2,81,root-beer
+2,81,quarter-pounder
+3,82,mccrispy
+3,82,chicken-nuggets
+4,83,chicken-nuggets
+4,83,quarter-pounder

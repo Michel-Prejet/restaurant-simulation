@@ -1,0 +1,16 @@
+1,80,double-big-mac
+1,80,poutine
+1,80,mcmuffin
+1,80,chicken-nuggets
+10,89,quarter-pounder
+10,89,iced-tea
+10,89,chicken-nuggets
+10,89,sausage-mcgriddles
+19,98,hot-chocolate
+19,98,root-beer
+19,98,sausage-mcgriddles
+19,98,hot-chocolate
+28,107,iced-tea
+28,107,big-mac
+28,107,burrito
+28,107,poutine

@@ -1,0 +1,8 @@
+1,80,root-beer
+1,80,breakfast-wrap
+2,81,mccrispy
+2,81,espresso
+3,82,latte
+3,82,chicken-nuggets
+4,83,chicken-nuggets
+4,83,iced-tea

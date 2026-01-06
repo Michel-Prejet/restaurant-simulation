@@ -1,0 +1,8 @@
+1,80,hamburger
+1,80,bagel
+10,89,coca-cola
+10,89,bagel
+19,98,bagel
+19,98,hot-chocolate
+28,107,quarter-pounder
+28,107,cheeseburger

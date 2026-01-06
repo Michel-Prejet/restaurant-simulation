@@ -1,0 +1,16 @@
+1,80,iced-tea
+1,80,espresso
+1,80,mcmuffin
+1,80,mccrispy
+6,85,coffee
+6,85,bagel
+6,85,cheeseburger
+6,85,poutine
+11,90,double-big-mac
+11,90,mccrispy
+11,90,fries
+11,90,quarter-pounder
+16,95,hamburger
+16,95,bagel
+16,95,espresso
+16,95,quarter-pounder
